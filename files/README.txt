@@ -1,15 +1,11 @@
-JAIMEAI - Motor de procesamiento
+JAIMEAI - Motor nativo inicial
 
-Producto: JAIMEAI
-Version: 1.0
-Entorno: production
+Archivo: JAIMEMotor.dll
+Arquitectura: Windows x64
+Interfaz exportada: jaimeai_init, jaimeai_process, jaimeai_result, jaimeai_shutdown
 
-Archivo principal: JAIMEMotor.dll
+IMPORTANTE: esta es una DLL de prueba de integracion. Exporta la interfaz
+que espera JAIMEAI3.py y permite comprobar la carga desde Helios, pero
+todavia NO realiza deteccion, seguimiento ni procesamiento de imagen.
+jaimeai_process devuelve 0 y el wrapper conserva el frame original.
 
-Este repositorio contiene los archivos de distribucion del launcher JAIMEAI.
-
-IMPORTANTE:
-JAIMEMotor.dll debe ser el archivo DLL nativo autentico, compilado para Windows
-y compatible con la interfaz que espera JAIMEAI3.py.
-
-No sustituir JAIMEMotor.dll por un archivo vacio o de prueba.
