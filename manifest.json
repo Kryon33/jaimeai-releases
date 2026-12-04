@@ -1,1 +1,15 @@
 
+{
+  "version": "1.0.0",
+  "files": {
+    "JAIMEMotor.dll": {
+      "size": "2048",
+      "sha256": "27710e2082bbcfcc99c285afa264e7ea7c90adb28ca714972c99c84ff6c3e002"
+    },
+    "README.txt": {
+      "size": "450",
+      "sha256": "f178a049b2333d84511238b91ce424c77217d3e533496d64a3416bca365f6815"
+    }
+  }
+}
+
